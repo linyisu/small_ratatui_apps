@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+members = [
+    "ratatui-counter",
+    "ratatui-json-editor",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+color-eyre = "0.6.5"
+crossterm = "0.29.0"
+ratatui = "0.30.2"

@@ -1,0 +1,9 @@
+[package]
+name = "ratatui-counter"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+color-eyre.workspace = true
+crossterm.workspace = true
+ratatui.workspace = true
